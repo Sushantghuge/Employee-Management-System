@@ -1,0 +1,5 @@
+database_url : ${DATABASE_URL:"mongodb://localhost:27017/ems"}
+
+security:
+  secret_key: ${SECRET_KEY:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"}
+  algorithm: ${ALGORITHM:"HS256"}

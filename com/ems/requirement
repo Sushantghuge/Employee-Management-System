@@ -1,0 +1,10 @@
+fastapi
+mongoengine
+uvicorn
+loguru
+pydentic
+fernet
+passlib
+python-jose
+PyYAML
+smart_config
